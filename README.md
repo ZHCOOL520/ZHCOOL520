@@ -28,7 +28,7 @@
 | :-- | :-- | :-- |
 | GitHub | `github.com/ZHCOOL520` | **[github.com/BOMODCN](https://github.com/BOMODCN)** |
 | 全部项目 | 原 ZHCOOL520 仓库 | **[BOMODCN 仓库列表](https://github.com/BOMODCN?tab=repositories)** |
-| 个人网站 | `zhcool520.xyz` | **[www.zhcool.xyz](https://bomod.cn/)** |
+| 个人网站 | `BOMOD.CN` | **[www.zhcool.xyz](https://bomod.cn/)** |
 
 ---
 
@@ -92,8 +92,8 @@
 ## 去哪里找我
 
 - GitHub：**[BOMODCN](https://github.com/BOMODCN)**
-- 个人网站：**[www.zhcool.xyz](https://bomod.cn/)**
-- 资源下载：**[www.zhcool.xyz/resources](https://bomod.cn/resources)**
+- 个人网站：**[BOMOD.CN](https://bomod.cn/)**
+- 资源下载：**[BOMOD.CN/resources](https://bomod.cn/resources)**
 
 <div align="center">
 <sub>ZHCOOL520 已归档，仅作跳转页保留　·　请访问 <a href="https://github.com/BOMODCN">github.com/BOMODCN</a></sub>
