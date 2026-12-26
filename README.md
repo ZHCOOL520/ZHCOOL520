@@ -9,7 +9,7 @@
 **这个账号已经改名，项目全部搬家了。**
 
 [![新的主页](https://img.shields.io/badge/%E6%96%B0%E7%9A%84%E4%B8%BB%E9%A1%B5-BOMODCN-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BOMODCN)
-[![个人网站](https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E7%BD%91%E7%AB%99-www.zhcool.xyz-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.zhcool.xyz/)
+[![个人网站](https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E7%BD%91%E7%AB%99-BOMOD.CN-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bomod.cn/)
 
 <sub>本页只用于说明改名与迁移，所有活跃开发都在 <a href="https://github.com/BOMODCN">BOMODCN</a>。</sub>
 
